@@ -23,6 +23,8 @@ test('baseline, unchanged, revision, and unavailable source remain distinct', as
     const c = await collectSourcebase(root, manifest, b.state); assert.equal(c.results[0].status, 'modified');
     await rm(join(root, file));
     const d = await collectSourcebase(root, manifest, c.state); assert.equal(d.results[0].status, 'unavailable_or_unconfirmed'); assert.deepEqual(d.state, c.state);
+    await writeFile(join(root, file), '---\ntype: published\nstatus: final\ntitle: Example\n---\nText');
+    const final = await collectSourcebase(root, manifest, c.state); assert.equal(final.results[0].status, 'modified');
     await writeFile(join(root, file), '# no metadata');
     const e = await collectSourcebase(root, manifest, c.state); assert.equal(e.results[0].status, 'unavailable_or_unconfirmed');
     await assert.rejects(collectSourcebase(root, { articles: [manifest.articles[0], manifest.articles[0]] }));

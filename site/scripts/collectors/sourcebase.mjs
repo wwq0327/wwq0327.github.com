@@ -44,8 +44,8 @@ export async function collectSourcebase(root, manifest, previous = {}) {
       const lines = ledger.split('\n');
       const row = lines.find(line => line.startsWith(`| ${entry.id} |`));
       const linked = lines.some(line => line.startsWith('|') && line.includes(`(${entry.path})`));
-      if (!row || !linked || !/\bpublished\b/.test(row) || data.type !== 'published' || data.status !== 'published') throw new Error('Publication not confirmed');
-      const title = raw.slice(match[0].length).match(/^#\s+(.+)$/m)?.[1];
+      if (!row || !linked || !/\bpublished\b/.test(row) || data.type !== 'published' || (data.status != null && !['published', 'final'].includes(data.status))) throw new Error('Publication not confirmed');
+      const title = raw.slice(match[0].length).match(/^#\s+(.+)$/m)?.[1] || (typeof data.title === 'string' ? data.title : null);
       if (!title) throw new Error('Missing title');
       const old = state.articles[entry.id];
       const hash = digest(raw);

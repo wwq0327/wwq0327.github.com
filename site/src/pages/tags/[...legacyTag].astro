@@ -1,0 +1,26 @@
+---
+import legacyTags from '../../data/legacy-tags.json';
+import { getTopics, topicLabel, topicPath } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const topics = await getTopics();
+  const names = new Set(topics.map((topic) => topic.name));
+  return legacyTags.map((path) => {
+    const label = topicLabel(path.split('/')[0]);
+    const target = names.has(label) ? topicPath(label) : '/topics/';
+    return { params: { legacyTag: path }, props: { target } };
+  });
+}
+const { target } = Astro.props;
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,follow" />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <title>标签入口已更新</title>
+  </head>
+  <body><p>标签入口已更新，请前往<a href={target}>浏览主题</a>。</p></body>
+</html>

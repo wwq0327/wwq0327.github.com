@@ -1,8 +1,29 @@
-{"articles":[
-  {"id":"B091","path":"published/2026-10-03-B091-AI陪读回到一个实验.md"},
-  {"id":"B092","path":"published/2026-10-03-B092-阅读量不高我为什么还想继续写.md"},
-  {"id":"B100","path":"published/2026-10-18-B100-我为什么越来越频繁地记录自己.md"},
-  {"id":"B104","path":"published/2026-10-26-B104-用AI写了这么久我为什么还要学习写作.md"},
-  {"id":"B105","path":"published/2026-10-30-B105-普通老师做个人账号.md"},
-  {"id":"B106","path":"published/2026-10-31-B106-用ChatGPT辅助写作怎样搭配模式和模型.md"}
-]}
+{
+  "articles": [
+    {
+      "id": "B091",
+      "path": "published/2026-10-03-B091-AI陪读回到一个实验.md"
+    },
+    {
+      "id": "B092",
+      "path": "published/2026-10-03-B092-阅读量不高我为什么还想继续写.md"
+    },
+    {
+      "id": "B100",
+      "path": "published/2026-10-18-B100-我为什么越来越频繁地记录自己.md"
+    },
+    {
+      "id": "B104",
+      "path": "published/2026-10-26-B104-用AI写了这么久我为什么还要学习写作.md"
+    },
+    {
+      "id": "B105",
+      "path": "published/2026-10-30-B105-普通老师做个人账号.md"
+    },
+    {
+      "id": "B106",
+      "path": "published/2026-10-31-B106-用ChatGPT辅助写作怎样搭配模式和模型.md"
+    }
+  ],
+  "discoverPublished": true
+}

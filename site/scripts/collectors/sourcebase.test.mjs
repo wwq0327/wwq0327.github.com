@@ -28,3 +28,22 @@ test('baseline, unchanged, revision, and unavailable source remain distinct', as
     await assert.rejects(collectSourcebase(root, { articles: [manifest.articles[0], manifest.articles[0]] }));
   } finally { await rm(root, { recursive: true, force: true }); }
 });
+test('first discovery baselines historical candidates and flags only later additions', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'site-sourcebase-discovery-'));
+  try {
+    await mkdir(join(root, 'published'));
+    const file = id => `published/2026-01-01-${id}-example.md`;
+    const manuscript = '---\ntype: published\nstatus: published\ncreated: 2026-01-01\n---\n# Example\nText';
+    const row = id => `| [Example](${file(id)}) |\n| ${id} | Example | published |\n`;
+    await writeFile(join(root, file('B001')), manuscript);
+    await writeFile(join(root, 'index.md'), row('B001'));
+    const manifest = { articles: [], discoverPublished: true };
+    const a = await collectSourcebase(root, manifest, { version: 1, articles: {} });
+    assert.equal(a.results[0].status, 'baseline'); assert.equal(a.results[0].scope, 'candidate');
+    await writeFile(join(root, file('B002')), manuscript);
+    await writeFile(join(root, 'index.md'), row('B001') + row('B002'));
+    const b = await collectSourcebase(root, manifest, a.state);
+    assert.equal(b.results.find(x => x.id === 'B001').status, 'unchanged');
+    assert.equal(b.results.find(x => x.id === 'B002').status, 'added');
+  } finally { await rm(root, { recursive: true, force: true }); }
+});

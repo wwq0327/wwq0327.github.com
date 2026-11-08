@@ -18,9 +18,23 @@ export async function collectSourcebase(root, manifest, previous = {}) {
     return readFile(actual, 'utf8');
   };
   const ledger = await safeRead('index.md');
-  const state = { version: 1, articles: { ...(previous.articles || {}) } };
+  const selected = new Set(manifest.articles.map(x => x.id));
+  const entries = [...manifest.articles];
+  if (manifest.discoverPublished === true) {
+    const candidates = new Map();
+    for (const match of ledger.matchAll(/\((published\/[^()\n]*-(B\d{3})-[^()\n]*\.md)\)/g)) {
+      const [, path, id] = match;
+      if (!candidates.has(id)) candidates.set(id, path);
+      else if (candidates.get(id) !== path) candidates.set(id, null);
+    }
+    for (const [id, path] of candidates) {
+      const row = ledger.split('\n').find(line => line.startsWith(`| ${id} |`));
+      if (path && !selected.has(id) && row && /\bpublished\b/.test(row)) entries.push({ id, path });
+    }
+  }
+  const state = { version: 1, articles: { ...(previous.articles || {}) }, discoveryBaseline: manifest.discoverPublished === true, discoveryKnown: manifest.discoverPublished === true ? entries.filter(x => !selected.has(x.id)).map(x => x.id) : (previous.discoveryKnown || []) };
   const results = [];
-  for (const entry of manifest.articles) {
+  for (const entry of entries) {
     if (!/^B\d{3}$/.test(entry.id) || !/^published\/[^/]+\.md$/.test(entry.path) || !entry.path.includes(`-${entry.id}-`)) throw new Error('Invalid article entry');
     try {
       const raw = await safeRead(entry.path);
@@ -35,11 +49,11 @@ export async function collectSourcebase(root, manifest, previous = {}) {
       if (!title) throw new Error('Missing title');
       const old = state.articles[entry.id];
       const hash = digest(raw);
-      const metadata = { id: entry.id, title, authored: iso(data.created), published: iso(data.published_date), originalUrl: typeof data.url === 'string' && /^https?:\/\//.test(data.url) ? data.url : null };
+      const metadata = { id: entry.id, scope: selected.has(entry.id) ? 'selected' : 'candidate', title, authored: iso(data.created), published: iso(data.published_date), originalUrl: typeof data.url === 'string' && /^https?:\/\//.test(data.url) ? data.url : null };
       state.articles[entry.id] = { hash };
-      results.push({ status: !old ? (previous.version === 1 ? 'added' : 'baseline') : old.hash === hash ? 'unchanged' : 'modified', ...metadata });
+      results.push({ status: !old ? (selected.has(entry.id) ? (previous.version === 1 ? 'added' : 'baseline') : (previous.discoveryBaseline && !(previous.discoveryKnown || []).includes(entry.id) ? 'added' : 'baseline')) : old.hash === hash ? 'unchanged' : 'modified', ...metadata });
     } catch {
-      results.push({ id: entry.id, status: 'unavailable_or_unconfirmed' });
+      results.push({ id: entry.id, scope: selected.has(entry.id) ? 'selected' : 'candidate', status: 'unavailable_or_unconfirmed' });
     }
   }
   return { state, results };

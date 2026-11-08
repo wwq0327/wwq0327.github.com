@@ -13,7 +13,7 @@ node --test site/scripts/collectors/github.test.mjs
 
 ## Sourcebase 已选文章
 
-`sourcebase.example.json` 只列当前已上站的 6 篇。需要增加文章时先核实公开范围，再在清单中明确添加文件；不会递归扫描其他资料。根目录可按机器调整，指向 Sourcebase 的 `content` 目录。
+`sourcebase.example.json` 列当前已上站的 6 篇；另从发布台账里已标记 published 的本人文章生成候选，仅核查 `published/` 的对应文件，不递归扫描其他资料。候选不等于获准在本站公开；要正式纳入需先核实，再加入清单。根目录可按机器调整，指向 Sourcebase 的 `content` 目录。
 
 ```sh
 node site/scripts/collectors/sourcebase.mjs /path/to/Sourcebase/content site/scripts/collectors/sourcebase.example.json /private/path/sourcebase-state.json /private/path/unique-sourcebase-report.json

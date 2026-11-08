@@ -164,6 +164,8 @@ const articleJsonLd = {
               </dd>
             </>
           )}
+          <dt>原文来源</dt>
+          <dd>{article.originalUrl ? <a href={article.originalUrl}>{article.platform ?? '查看原文'}</a> : '原文链接未确认'}</dd>
           <dt>固定链接</dt>
           <dd>{workPath(entry)}</dd>
         </dl>

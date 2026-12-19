@@ -4,7 +4,7 @@
     "title": "wanqing｜思考有迹，实践有形",
     "description": "wanqing 的个人网站：语文老师，也写公众号、拍视频，记录项目、文字与视频。",
     "url": "https://wanqing.wang/",
-    "lastUpdated": "2026-11-08",
+    "lastUpdated": "2026-12-19",
     "language": "zh-CN",
     "license": "文字与图片未经说明均为 wanqing 所有；引用请注明来源。"
   },
@@ -69,6 +69,95 @@
     "url": "https://wanqing.wang/about/"
   },
   "projects": [
+    {
+      "id": "mac-buying-guide",
+      "title": "止损买 Mac",
+      "summary": "Mac 选购静态决策与研究站：换机闸门、交互决策器、防滑坡账本与七类画像详情。",
+      "purpose": "帮打算换 Mac 的人先判断要不要买，再按负载、外出频率、外设和预算收敛到具体配置。",
+      "audience": "正在纠结买哪台 Mac、或想避免一路加配超预算的人。",
+      "stage": "released",
+      "verification": "partial",
+      "useCases": [
+        "research",
+        "productivity"
+      ],
+      "provenance": "在线页面与 GitHub 公开仓库（2026-12-19 核对）",
+      "limitations": [
+        "仓库说明数据基于 2026 年 12 月 Apple 中国大陆官网（apple.com.cn）核验，价格与在售配置会随官方调整而变化。",
+        "选购结论与算账器用于辅助梳理预算和需求，购前仍需以官网实价和个人使用场景为准。",
+        "本轮仅核实站点可访问与公开说明，未逐项复核所有机型价格与优惠。"
+      ],
+      "links": [
+        {
+          "label": "在线访问",
+          "url": "https://wanqing.wang/mac-buying-guide/",
+          "kind": "demo"
+        },
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/wwq0327/mac-buying-guide",
+          "kind": "repo"
+        }
+      ],
+      "changes": [
+        {
+          "date": "2026-12-19",
+          "summary": "上线静态决策与研究站，含换机闸门、4 步决策器、防滑坡账本游标尺、本地大模型与云端 API 算账器及七类画像详情页。",
+          "evidenceUrl": "https://wanqing.wang/mac-buying-guide/"
+        }
+      ],
+      "dates": {
+        "started": "2026-12-19",
+        "released": "2026-12-19",
+        "updated": "2026-12-19"
+      },
+      "bodyMarkdown": "## 解决什么问题\n\n买 Mac 容易陷入「加一点内存、再加一点硬盘、再升一档芯片」的加价滑坡，纠结很久也下不了手。\n\n「止损买 Mac」把“不买”也当成一个认真结论，提供换机闸门、4 步交互决策器、防滑坡账本游标尺、本地大模型 vs 云端 API 算账器和七类典型画像详情页。\n\n## 现在是什么状态\n\n独立静态网页已上线，可直接访问 [wanqing.wang/mac-buying-guide/](https://wanqing.wang/mac-buying-guide/)；源码与研究文档公开在 GitHub。\n\n## 限制\n\n价格与产品线数据按仓库说明核验于 2026 年 12 月（apple.com.cn）。官方价格、教育优惠、翻新库存与配置组合会随时变化，下单前请以官方页面为准。",
+      "url": "https://wanqing.wang/projects/mac-buying-guide/"
+    },
+    {
+      "id": "gaoqianqian",
+      "title": "搞钱钱：小项目清单",
+      "summary": "一个普通人的线上小项目清单，按时间、渠道或内容能力分为三条路，整理公开官方入口。",
+      "purpose": "把公开可查的线上小项目按所需投入分类，写清楚怎么玩、钱从哪来、要留心什么。",
+      "audience": "想先搞清门槛、结算方式和注意事项，再决定要不要尝试的人。",
+      "stage": "released",
+      "verification": "partial",
+      "useCases": [
+        "productivity"
+      ],
+      "provenance": "在线页面与 GitHub 公开仓库（2026-12-19 核对）",
+      "limitations": [
+        "仅整理公开信息与官方入口，不附带邀请码和返利链接，也不作收益承诺。",
+        "各平台规则、单价与结算时间以官方页面为准，可能随时变动。",
+        "页面标注整理于 2026.12.15；本轮仅核实页面可访问，未逐项实测各平台任务与结算。"
+      ],
+      "links": [
+        {
+          "label": "在线访问",
+          "url": "https://wanqing.wang/gaoqianqian/",
+          "kind": "demo"
+        },
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/wwq0327/gaoqianqian",
+          "kind": "repo"
+        }
+      ],
+      "changes": [
+        {
+          "date": "2026-12-15",
+          "summary": "整理发布小项目清单静态站（点击任务、分享链接、邀新奖励三条路）。",
+          "evidenceUrl": "https://wanqing.wang/gaoqianqian/"
+        }
+      ],
+      "dates": {
+        "started": "2026-12-15",
+        "released": "2026-12-15",
+        "updated": "2026-12-15"
+      },
+      "bodyMarkdown": "## 解决什么问题\n\n想找一点线上副业或零碎收入渠道时，最容易碰到的问题是信息散乱、真假难辨，很多清单还夹着邀请码和收益承诺。\n\n「搞钱钱」把公开可查的小项目按你手里已有的时间、渠道或内容能力分成三条路：点击任务、分享链接、邀新奖励，尽量先说清楚怎么玩、钱从哪来、要留心什么。\n\n## 现在是什么状态\n\n独立静态网页已上线，可直接访问 [wanqing.wang/gaoqianqian/](https://wanqing.wang/gaoqianqian/)；页面标注整理于 2026.12.15，源码公开在 GitHub。\n\n## 限制\n\n这里只做公开信息整理，不收取费用，不附带邀请码和返利链接，也不提供任何收益保证。具体规则、单价和结算时间以各平台官方页面为准。",
+      "url": "https://wanqing.wang/projects/gaoqianqian/"
+    },
     {
       "id": "keep-awake",
       "title": "Keep Awake",
@@ -2655,6 +2744,28 @@
     }
   ],
   "activities": [
+    {
+      "id": "mac-buying-guide-site",
+      "occurredAt": "2026-12-19",
+      "kind": "project-release",
+      "summary": "上线「止损买 Mac」选购决策站，含换机闸门、4 步决策器与防滑坡账本。",
+      "related": {
+        "type": "project",
+        "id": "mac-buying-guide"
+      },
+      "evidenceUrl": "https://wanqing.wang/mac-buying-guide/"
+    },
+    {
+      "id": "gaoqianqian-site",
+      "occurredAt": "2026-12-15",
+      "kind": "project-release",
+      "summary": "上线「搞钱钱」小项目清单网页，按点击任务、分享链接、邀新奖励三条路整理公开官方入口。",
+      "related": {
+        "type": "project",
+        "id": "gaoqianqian"
+      },
+      "evidenceUrl": "https://wanqing.wang/gaoqianqian/"
+    },
     {
       "id": "dsh-token-bill-four-layers",
       "occurredAt": "2026-11-08",

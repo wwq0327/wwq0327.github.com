@@ -56,7 +56,17 @@ const filters = (Object.keys(projectUseLabels) as ProjectUse[]).filter((use) => 
               <p class="project-tile__summary">{project.data.summary}</p>
               <div class="project-tile__body">
                 <p class="project-tile__audience">{project.data.audience}</p>
-                <a class="project-tile__link" href={projectPath(project)}>了解项目 <span aria-hidden="true">↗</span></a>
+                <div class="project-tile__actions">
+                  {project.data.links.find((link) => link.kind === 'demo') && (
+                    <a
+                      class="project-tile__link project-tile__link--primary"
+                      href={project.data.links.find((link) => link.kind === 'demo')!.url}
+                    >
+                      在线访问 <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                  <a class="project-tile__link" href={projectPath(project)}>了解项目 <span aria-hidden="true">↗</span></a>
+                </div>
               </div>
             </li>
           ))}

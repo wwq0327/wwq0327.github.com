@@ -29,6 +29,11 @@ const projectList = [
   ...featuredProjects,
   ...projects.filter((project) => !project.data.featured),
 ].slice(0, 3);
+const webProjects = projects.filter(
+  (project) =>
+    !project.data.featured &&
+    project.data.links.some((link) => link.kind === 'demo'),
+);
 const featuredArticles = articles.filter((article) => article.data.featured);
 const articleList = [
   ...featuredArticles,
@@ -148,6 +153,29 @@ const activityHref = (related: { type: 'project' | 'work'; id: string }) =>
         </ul>
         <p class="ongoing__note">相关方向各自独立，不代表已经集成，也不代表教学效果已被验证。</p>
         <a class="text-link" href="/projects/">全部项目</a>
+
+        {webProjects.length > 0 && (
+          <div class="ongoing__sub">
+            <p class="eyebrow">Web Sites / 网页小工具</p>
+            <h2 id="web-tools-title">直接打开的小站</h2>
+            <ul class="ongoing__list">
+              {webProjects.map((project) => {
+                const demo = project.data.links.find((link) => link.kind === 'demo')!;
+                return (
+                  <li>
+                    <a href={demo.url}>
+                      <span class="ongoing__title">{project.data.title}</span>
+                      <span class="ongoing__stage">打开 <span aria-hidden="true">↗</span></span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+            <p class="ongoing__subnote">
+              独立的静态网页项目，点开即可访问；说明与限制见<a href="/projects/">项目目录</a>。
+            </p>
+          </div>
+        )}
       </aside>
     </div>
 

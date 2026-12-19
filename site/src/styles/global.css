@@ -1574,6 +1574,29 @@ a:hover {
   line-height: 1.9;
 }
 
+.ongoing__sub {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.ongoing__subnote {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.ongoing__subnote a {
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 1px;
+}
+
+.ongoing__subnote a:hover {
+  border-bottom-color: var(--accent);
+}
+
 /* ---------- 首页：最近写的 ---------- */
 
 .writing-grid {
@@ -1759,11 +1782,22 @@ html:not(.has-js) .filter-chip {
   line-height: 1.8;
 }
 
+.project-tile__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+}
+
 .project-tile__link {
   font-family: var(--font-sans);
   font-size: 12.5px;
   letter-spacing: 0.04em;
   text-decoration: none;
+}
+
+.project-tile__link--primary {
+  font-weight: 500;
 }
 
 .grid-note {

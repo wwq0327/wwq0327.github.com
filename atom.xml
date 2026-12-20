@@ -5,8 +5,20 @@
   <id>https://wanqing.wang/</id>
   <link href="https://wanqing.wang/atom.xml" rel="self" type="application/atom+xml" />
   <link href="https://wanqing.wang/" rel="alternate" type="text/html" />
-  <updated>2026-11-21T16:00:00.000Z</updated>
+  <updated>2026-12-19T16:00:00.000Z</updated>
   <author><name>wanqing</name><uri>https://wanqing.wang/about/</uri></author>
+  <entry>
+    <title>用 Orca 搭了一个“写作总编”：我是怎样让它按我的规矩跑完一篇公众号的</title>
+    <id>https://wanqing.wang/writing/orca-writing-editor/</id>
+    <link href="https://wanqing.wang/writing/orca-writing-editor/" />
+    <published>2026-12-19T16:00:00.000Z</published>
+    <updated>2026-12-19T16:00:00.000Z</updated>
+    <summary>在 Orca 里连上本地写作文件夹，搭一个常驻「写作总编」助手，把写作规矩钉进工具，靠确认卡点和独立空白窗口盲审跑完一篇公众号的全过程。</summary>
+    <category term="AI" />
+    <category term="写作" />
+    <category term="工作流" />
+    <category term="工具" />
+  </entry>
   <entry>
     <title>豆包、WorkBuddy、千问，哪个最容易上手，就先用哪个</title>
     <id>https://wanqing.wang/writing/start-with-the-ai-at-hand/</id>

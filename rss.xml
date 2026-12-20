@@ -5,8 +5,19 @@
     <link>https://wanqing.wang/</link>
     <description>wanqing 的个人网站：项目、文字与视频，以及它们发生的时间。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 21 Nov 2026 16:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:00:00 GMT</lastBuildDate>
     <atom:link href="https://wanqing.wang/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>用 Orca 搭了一个“写作总编”：我是怎样让它按我的规矩跑完一篇公众号的</title>
+      <link>https://wanqing.wang/writing/orca-writing-editor/</link>
+      <guid isPermaLink="true">https://wanqing.wang/writing/orca-writing-editor/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+      <description>在 Orca 里连上本地写作文件夹，搭一个常驻「写作总编」助手，把写作规矩钉进工具，靠确认卡点和独立空白窗口盲审跑完一篇公众号的全过程。</description>
+      <category>AI</category>
+      <category>写作</category>
+      <category>工作流</category>
+      <category>工具</category>
+    </item>
     <item>
       <title>豆包、WorkBuddy、千问，哪个最容易上手，就先用哪个</title>
       <link>https://wanqing.wang/writing/start-with-the-ai-at-hand/</link>

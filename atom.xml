@@ -5,8 +5,49 @@
   <id>https://wanqing.wang/</id>
   <link href="https://wanqing.wang/atom.xml" rel="self" type="application/atom+xml" />
   <link href="https://wanqing.wang/" rel="alternate" type="text/html" />
-  <updated>2026-11-07T16:00:00.000Z</updated>
+  <updated>2026-11-21T16:00:00.000Z</updated>
   <author><name>wanqing</name><uri>https://wanqing.wang/about/</uri></author>
+  <entry>
+    <title>豆包、WorkBuddy、千问，哪个最容易上手，就先用哪个</title>
+    <id>https://wanqing.wang/writing/start-with-the-ai-at-hand/</id>
+    <link href="https://wanqing.wang/writing/start-with-the-ai-at-hand/" />
+    <published>2026-11-21T16:00:00.000Z</published>
+    <updated>2026-11-21T16:00:00.000Z</updated>
+    <summary>从模型账单和几个小实验说起，聊聊怎样用手头顺手、试起来成本低的 AI 做出第一版。</summary>
+    <category term="AI" />
+    <category term="工具" />
+  </entry>
+  <entry>
+    <title>AI 越顺手，我越怕自己变钝：用了大半年后，我决定把这三步攥回自己手里</title>
+    <id>https://wanqing.wang/writing/three-steps-to-keep-when-using-ai/</id>
+    <link href="https://wanqing.wang/writing/three-steps-to-keep-when-using-ai/" />
+    <published>2026-11-21T16:00:00.000Z</published>
+    <updated>2026-11-21T16:00:00.000Z</updated>
+    <summary>这大半年，AI 越用越顺手了。长文章丢进去几秒出摘要，文字点一下就顺溜。可用着用着，我突然有点发虚：东西出得越来越快，我好像反而在慢慢变钝，对着顺滑的结果，越来越摸不准自己的判断和脾气。 如果…</summary>
+    <category term="AI" />
+    <category term="阅读" />
+    <category term="写作" />
+  </entry>
+  <entry>
+    <title>AI 这么强，不会写代码的普通人会被替代吗？用大半年后我的真实答案</title>
+    <id>https://wanqing.wang/writing/using-ai-without-coding/</id>
+    <link href="https://wanqing.wang/writing/using-ai-without-coding/" />
+    <published>2026-11-21T16:00:00.000Z</published>
+    <updated>2026-11-21T16:00:00.000Z</updated>
+    <summary>这阵子上网，总能刷到别人用 AI 写代码、做游戏、做设计、做视频，还有各种运营玩法。说实话，看得多了，我偶尔也会冒出一点焦虑：工具强到这个地步，我们这些不会写代码的普通人，尤其是平时跟文字和课…</summary>
+    <category term="AI" />
+    <category term="工具" />
+  </entry>
+  <entry>
+    <title>给AI充钱好几百，没赚一分钱，我为什么还继续</title>
+    <id>https://wanqing.wang/writing/why-i-keep-spending-on-ai/</id>
+    <link href="https://wanqing.wang/writing/why-i-keep-spending-on-ai/" />
+    <published>2026-11-21T16:00:00.000Z</published>
+    <updated>2026-11-21T16:00:00.000Z</updated>
+    <summary>聊一下最近的情况吧。 先算笔账。这个月给 DeepSeek 充了两三百，加上其他一些模型，算下来五六百块。赚回来多少呢？五六块钱都没赚到。从这个角度看，就是一笔赔本生意。这篇就记记这个月钱花在…</summary>
+    <category term="AI" />
+    <category term="写作" />
+  </entry>
   <entry>
     <title>DSH 账单越滚越大？先做四层，再谈换模型</title>
     <id>https://wanqing.wang/writing/dsh-token-bill-four-layers/</id>

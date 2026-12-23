@@ -4,7 +4,7 @@
     "title": "wanqing｜思考有迹，实践有形",
     "description": "wanqing 的个人网站：语文老师，也写公众号、拍视频，记录项目、文字与视频。",
     "url": "https://wanqing.wang/",
-    "lastUpdated": "2026-12-20",
+    "lastUpdated": "2026-12-23",
     "language": "zh-CN",
     "license": "文字与图片未经说明均为 wanqing 所有；引用请注明来源。"
   },
@@ -72,8 +72,8 @@
     {
       "id": "mac-buying-guide",
       "title": "止损买 Mac",
-      "summary": "Mac 选购静态决策与研究站：换机闸门、交互决策器、防滑坡账本与七类画像详情。",
-      "purpose": "帮打算换 Mac 的人先判断要不要买，再按负载、外出频率、外设和预算收敛到具体配置。",
+      "summary": "Mac 选购静态决策与研究站：换机闸门、5 题交互决策器、防滑坡账本与八类画像详情（含本地 AI Studio 64GB 画像）。",
+      "purpose": "帮打算换 Mac 的人先判断要不要买，再按负载、本地大模型需求、外出频率、外设和预算收敛到具体配置。",
       "audience": "正在纠结买哪台 Mac、或想避免一路加配超预算的人。",
       "stage": "released",
       "verification": "partial",
@@ -81,7 +81,7 @@
         "research",
         "productivity"
       ],
-      "provenance": "在线页面与 GitHub 公开仓库（2026-12-19 核对）",
+      "provenance": "在线页面与 GitHub 公开仓库（2026-12-23 核对）",
       "limitations": [
         "仓库说明数据基于 2026 年 12 月 Apple 中国大陆官网（apple.com.cn）核验，价格与在售配置会随官方调整而变化。",
         "选购结论与算账器用于辅助梳理预算和需求，购前仍需以官网实价和个人使用场景为准。",
@@ -104,15 +104,109 @@
           "date": "2026-12-19",
           "summary": "上线静态决策与研究站，含换机闸门、4 步决策器、防滑坡账本游标尺、本地大模型与云端 API 算账器及七类画像详情页。",
           "evidenceUrl": "https://wanqing.wang/mac-buying-guide/"
+        },
+        {
+          "date": "2026-12-23",
+          "summary": "交互决策器升级为 5 题（新增本地大模型需求与内存避坑指引），扩充为八类画像并新增本地大模型 / Personal Agent 长驻画像（Mac Studio 64GB，提交 280c9d4）。",
+          "evidenceUrl": "https://github.com/wwq0327/mac-buying-guide/commit/280c9d4"
         }
       ],
       "dates": {
         "started": "2026-12-19",
         "released": "2026-12-19",
-        "updated": "2026-12-19"
+        "updated": "2026-12-23"
       },
-      "bodyMarkdown": "## 解决什么问题\n\n买 Mac 容易陷入「加一点内存、再加一点硬盘、再升一档芯片」的加价滑坡，纠结很久也下不了手。\n\n「止损买 Mac」把“不买”也当成一个认真结论，提供换机闸门、4 步交互决策器、防滑坡账本游标尺、本地大模型 vs 云端 API 算账器和七类典型画像详情页。\n\n## 现在是什么状态\n\n独立静态网页已上线，可直接访问 [wanqing.wang/mac-buying-guide/](https://wanqing.wang/mac-buying-guide/)；源码与研究文档公开在 GitHub。\n\n## 限制\n\n价格与产品线数据按仓库说明核验于 2026 年 12 月（apple.com.cn）。官方价格、教育优惠、翻新库存与配置组合会随时变化，下单前请以官方页面为准。",
+      "bodyMarkdown": "## 解决什么问题\n\n买 Mac 容易陷入「加一点内存、再加一点硬盘、再升一档芯片」的加价滑坡，纠结很久也下不了手。\n\n「止损买 Mac」把“不买”也当成一个认真结论，提供换机闸门、5 题交互决策器、防滑坡账本游标尺、本地大模型 vs 云端 API 算账器和八类典型画像详情页（含本地大模型 / Personal Agent 长驻的 Mac Studio 64GB 画像）。\n\n## 现在是什么状态\n\n独立静态网页已上线，可直接访问 [wanqing.wang/mac-buying-guide/](https://wanqing.wang/mac-buying-guide/)；源码与研究文档公开在 GitHub。\n\n## 限制\n\n价格与产品线数据按仓库说明核验于 2026 年 12 月（apple.com.cn）。官方价格、教育优惠、翻新库存与配置组合会随时变化，下单前请以官方页面为准。",
       "url": "https://wanqing.wang/projects/mac-buying-guide/"
+    },
+    {
+      "id": "pingyu-helper",
+      "title": "教师期末评语助手",
+      "summary": "本地离线的学生期末评语组合生成与批量导出小工具，支持名单导入、六维特点选配、16 种卡片排版及 Word/Excel/PDF 导出。",
+      "purpose": "帮教师在浏览器本地批量起草、微调和排版学生期末评语，减少重复录入，同时把学生名单与评语留在本机。",
+      "audience": "需要批量撰写、质检、排版与导出学生期末评语的班主任和任课教师。",
+      "stage": "released",
+      "verification": "partial",
+      "useCases": [
+        "teaching",
+        "productivity"
+      ],
+      "provenance": "在线页面与 GitHub 公开仓库（2026-12-23 核对）",
+      "limitations": [
+        "完全在浏览器本地运行，数据保存在当前浏览器 localStorage，不提供云端同步；清理浏览器数据或换设备前需及时导出备份。",
+        "组合生成的评语仅作为起草初稿，仍需教师结合学生实际情况逐一复核与润色，不替代人工判断。",
+        "Word 导出采用 HTML 封装的 .doc 格式，在不同办公软件中的版式细节可能略有差异；仓库暂未附带开源协议（LICENSE），本轮仅核实线上页面与公开源码，未导入真实班级数据逐项实测。"
+      ],
+      "links": [
+        {
+          "label": "在线访问",
+          "url": "https://wanqing.wang/pingyu-helper/",
+          "kind": "demo"
+        },
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/wwq0327/pingyu-helper",
+          "kind": "repo"
+        }
+      ],
+      "changes": [
+        {
+          "date": "2026-12-23",
+          "summary": "上线本地离线静态站，包含评语工作台、六维特点与速记识别、16 种评语卡片排版、班级概览与质检，以及 Word / Excel / 打印 PDF 批量导出。",
+          "evidenceUrl": "https://wanqing.wang/pingyu-helper/"
+        }
+      ],
+      "dates": {
+        "started": "2026-12-23",
+        "released": "2026-12-23",
+        "updated": "2026-12-23"
+      },
+      "bodyMarkdown": "## 解决什么问题\n\n期末给全班几十名学生写评语时，容易在重复措辞和格式整理上耗费大量时间；而把学生姓名和表现传到第三方在线工具，又会有隐私顾虑。\n\n「教师期末评语助手」采用 Astro 静态壳加单文件原生 JavaScript（无外部运行时依赖），所有数据仅留在本机浏览器中。支持上传 `.xlsx` / `.csv` 名单或直接粘贴姓名（也内置 52 人示例班级体验）；在评语工作台按学习习惯、课堂表现、品德表现、做事态度、兴趣特长、成长变化六个维度勾选特点，并支持一句话速记识别、补充“专属小事”与自定义点评；自动匹配 9 种学生类型、3 档评语档位与简洁/标准/走心三档篇幅，并附带 16 种评语卡片排版、班级概览与质检，以及导出 Word（`.doc`）、Excel（`.xlsx`）和打印/导出 PDF。\n\n## 现在是什么状态\n\n独立静态网页已上线，可直接访问 [wanqing.wang/pingyu-helper/](https://wanqing.wang/pingyu-helper/)；源码公开在 GitHub。\n\n## 限制\n\n工具只生成可编辑的评语初稿，正式发出前仍需要老师逐一核对学生真实表现。所有内容存储在当前浏览器 `localStorage` 中，不上传服务器也不自动跨设备同步；仓库尚未附带 `LICENSE` 文件。",
+      "url": "https://wanqing.wang/projects/pingyu-helper/"
+    },
+    {
+      "id": "pomodoro-timer",
+      "title": "番茄百货：九宫格番茄钟",
+      "summary": "九款实体器物风格的在线番茄钟，每款配专属 Web Audio 合成音效，支持自定义时长、专注便签与今日统计。",
+      "purpose": "提供九种不同视觉质感与声音反馈的浏览器番茄钟，免登录、全本地运行，让专注计时更有器物手感。",
+      "audience": "想用浏览器番茄钟专注学习或工作，又希望界面和音效各有性格的人。",
+      "stage": "released",
+      "verification": "partial",
+      "useCases": [
+        "productivity"
+      ],
+      "provenance": "在线页面与 GitHub 公开仓库（2026-12-23 核对）",
+      "limitations": [
+        "时长设置、专注便签与今日统计仅保存在当前浏览器 localStorage，清除缓存或更换设备不会同步。",
+        "防息屏（Wake Lock API）、系统通知与 Web Audio 音效受浏览器权限及兼容性限制，不同终端表现可能略有差异。",
+        "仓库暂未附带开源协议（LICENSE）文件，且 GitHub 仓库简介仍为早期三风格描述；本轮仅核实线上页面与公开源码，未在各终端完整跑完所有计时周期。"
+      ],
+      "links": [
+        {
+          "label": "在线访问",
+          "url": "https://wanqing.wang/pomodoro-timer/",
+          "kind": "demo"
+        },
+        {
+          "label": "GitHub 仓库",
+          "url": "https://github.com/wwq0327/pomodoro-timer",
+          "kind": "repo"
+        }
+      ],
+      "changes": [
+        {
+          "date": "2026-12-23",
+          "summary": "重构上线为「番茄百货」九宫格版本（波普番茄、机械翻页、像素掌机、磁带随身听、彩虹拍立得、辉光管指令舱、街角贩卖机、票根打印机、胡桃木黑胶机），配备 9 套专属 Web Audio 合成音效、专注便签与跨款共享的今日累计统计。",
+          "evidenceUrl": "https://wanqing.wang/pomodoro-timer/"
+        }
+      ],
+      "dates": {
+        "started": "2026-12-23",
+        "released": "2026-12-23",
+        "updated": "2026-12-23"
+      },
+      "bodyMarkdown": "## 解决什么问题\n\n市面上的网页番茄钟大多长着相似的极简倒计时界面，用久了缺少仪式感，也常常带着登录弹窗或多余依赖。\n\n「番茄百货」把番茄钟做成 3×3 九宫格实体风格收藏：波普番茄、机械翻页、像素掌机、磁带随身听、彩虹拍立得、辉光管指令舱、街角贩卖机、票根打印机和胡桃木黑胶机。每款都配有专属 Web Audio 合成音效（到点铃声与按键音），支持按风格独立自定义专注/小憩/长休时长、单行专注便签直印在器物界面上、跨款共享的今日累计统计、防息屏（Wake Lock）、可选自动连播、系统通知与空格键快捷控制。\n\n## 现在是什么状态\n\n独立静态网站已基于 Astro 与 TypeScript 构建并上线，可直接访问 [wanqing.wang/pomodoro-timer/](https://wanqing.wang/pomodoro-timer/)；源码公开在 GitHub，免登录且离线可用。\n\n## 限制\n\n所有设置与今日累计记录均存于本机浏览器 `localStorage`，不提供跨设备同步；防息屏与系统通知依赖浏览器支持和授权。仓库尚未附带 `LICENSE` 文件，GitHub 仓库简介目前仍停留在早期的三风格说明，实际功能以最新源码与线上九宫格版本为准。",
+      "url": "https://wanqing.wang/projects/pomodoro-timer/"
     },
     {
       "id": "tingchao-bili-music",
@@ -3362,6 +3456,28 @@
     }
   ],
   "activities": [
+    {
+      "id": "pingyu-helper-site",
+      "occurredAt": "2026-12-23",
+      "kind": "project-release",
+      "summary": "上线「教师期末评语助手」本地离线网页工具，支持名单导入、评语组合生成、16 种卡片排版与 Word/Excel 批量导出。",
+      "related": {
+        "type": "project",
+        "id": "pingyu-helper"
+      },
+      "evidenceUrl": "https://wanqing.wang/pingyu-helper/"
+    },
+    {
+      "id": "pomodoro-timer-site",
+      "occurredAt": "2026-12-23",
+      "kind": "project-release",
+      "summary": "上线「番茄百货」九宫格在线番茄钟，含 9 款实体器物风格、专属 Web Audio 合成音效与今日专注统计。",
+      "related": {
+        "type": "project",
+        "id": "pomodoro-timer"
+      },
+      "evidenceUrl": "https://wanqing.wang/pomodoro-timer/"
+    },
     {
       "id": "orca-writing-editor",
       "occurredAt": "2026-12-20",
